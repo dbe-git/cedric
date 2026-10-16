@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedric</title>
+<meta name="description" content="Cedric: a private, personal voice assistant for one user.">
+<style>
+  :root { --bg: #f7f8fa; --fg: #1d2129; --muted: #5b6270; --accent: #1d97a3; --card: #ffffff; --line: #e3e6eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0c0f12; --fg: #eef1f4; --muted: #9aa3ae; --accent: #32c6d4; --card: #151a1f; --line: #262c33; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 40px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); font-size: 19px; margin: 0 0 32px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; margin: 0 0 16px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 10px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); margin-right: 12px; vertical-align: 6px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent); }
+</style>
+</head>
+<body>
+<main>
+  <h1><span class="dot"></span>Cedric</h1>
+  <p class="tagline">A private, personal voice assistant for one user.</p>
+
+  <section>
+    <p>Cedric is a personal hobby project: a voice assistant that I use on my mobile device and in my vehicle through Android Auto. It is not a commercial product, it is not distributed to the public, and it has exactly one user, me.</p>
+  </section>
+
+  <section>
+    <h2>What Cedric does</h2>
+    <ul>
+      <li>Answers spoken questions while I drive: the weather, my schedule, quick look-ups.</li>
+      <li>Keeps me up to date on my own fantasy football team, for example by alerting me when one of my starters is injured or ruled out before kickoff.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How Cedric uses Yahoo Fantasy Sports data</h2>
+    <p>Cedric uses the Yahoo Fantasy Sports API only for the single league and team that I personally manage. It reads:</p>
+    <ul>
+      <li>league settings and the schedule,</li>
+      <li>rosters and my team's current lineup,</li>
+      <li>player status, injuries and news,</li>
+      <li>matchups, projections and scores.</li>
+    </ul>
+    <p>Cedric uses this data only to answer my own questions and to notify me. Any lineup change is made by me, myself.</p>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <ul>
+      <li>Fantasy data is used only for my own account and league, and is never shown to anyone else.</li>
+      <li>Nothing is sold, shared with third parties, published or used for advertising.</li>
+      <li>Data is kept privately and only as long as it's useful for the current season.</li>
+      <li>Login credentials are never stored by Cedric; access uses Yahoo's standard sign-in (OAuth).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this project: <a href="mailto:sniffle-vague1t@icloud.com">sniffle-vague1t@icloud.com</a></p>
+  </section>
+</main>
+</body>
+</html>
